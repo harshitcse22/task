@@ -1,0 +1,45 @@
+.header-card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+.main-content-card {
+  background-color: #f0f0f0;
+  padding: 20px;
+  padding-bottom: 40px;
+  border-left: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.blank-card {
+  background-color: #f0f0f0;
+  height: 370px;
+  border-left: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.footer-card {
+  background-color: #f0f0f0;
+  height: 40px;
+  border-left: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.header-card .title {
+  margin-bottom: 0;
+  font-size: 24px;
+}
+
+.main-content-card .profile-section {
+  margin-bottom: 20px;
+}
+
+.main-content-card .subtitle {
+  margin-bottom: 0;
+  color: #666;
+  line-height: 1.5;
+}
